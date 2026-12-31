@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Reversi Pulse</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">REVERSI PULSE</div>
+        <div class="pill c1"><span class="dot cyan"></span><strong id="p1Val">2</strong></div>
+        <div class="pill c2"><span class="dot rose"></span><strong id="p2Val">2</strong></div>
+        <div id="turnPill" class="pill turn">CYAN TURN</div>
+      </div>
+      <div class="tb-g">
+        <button id="modeBtn" class="btn-sm" type="button">VS AI (HARD)</button>
+        <button id="newBtn" class="btn-sm" type="button">NEW GAME</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="foot">Click a highlighted square to flank &amp; flip opponent discs · Control corners to win</div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">MATCH COMPLETE</div>
+        <h2 id="winTitle">CYAN WINS!</h2>
+        <p id="winSub" class="sub">38 — 26</p>
+        <button id="againBtn" class="btn-pri" type="button">REMATCH</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
