@@ -92,7 +92,7 @@
 
   function resetRun() {
     var sh = shaft();
-    player = { x: sh.left + 16, y: 0, vx: 0, vy: -260, r: 15, wall: -1, inv: 0 };
+    player = { x: sh.left + 16, y: 0, vx: 0, vy: -260, r: 15, wall: -1, inv: 1.4 };
     camY = -viewH * 0.65;
     heightM = 0;
     coins = 0;
@@ -100,8 +100,8 @@
     orbs = [];
     trail = [];
     revivedOnce = false;
-    nextY = -220;
-    for (var i = 0; i < 8; i++) { genRow(nextY); nextY -= 190 + Math.random() * 60; }
+    nextY = -440;
+    for (var i = 0; i < 8; i++) { genRow(nextY); nextY -= 210 + Math.random() * 60; }
     updateHud();
   }
 
@@ -252,14 +252,18 @@
       var sw = saws[s];
       ctx.save();
       ctx.translate(sw.x, sw.y);
+      ctx.fillStyle = "rgba(255, 64, 96, 0.28)";
+      ctx.beginPath(); ctx.arc(0, 0, sw.r + 8, 0, Math.PI * 2); ctx.fill();
       ctx.rotate(now * 0.008 * sw.side);
-      ctx.fillStyle = "#f43f5e";
+      ctx.fillStyle = "#ff2e63";
       ctx.beginPath(); ctx.arc(0, 0, sw.r, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = "#ffe4e6";
-      ctx.lineWidth = 3;
-      ctx.setLineDash([6, 6]);
+      ctx.strokeStyle = "#fef08a";
+      ctx.lineWidth = 4;
+      ctx.setLineDash([7, 5]);
       ctx.stroke();
       ctx.setLineDash([]);
+      ctx.fillStyle = "#ffffff";
+      ctx.beginPath(); ctx.arc(0, 0, sw.r * 0.34, 0, Math.PI * 2); ctx.fill();
       ctx.restore();
     }
 
