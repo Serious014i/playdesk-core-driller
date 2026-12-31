@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Cafe Rush</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">CAFE RUSH</div>
+        <div class="pill"><span class="lbl">TIPS</span><strong id="scoreVal">$0</strong></div>
+        <div class="pill"><span class="lbl">STREAK</span><strong id="streakVal">x1</strong></div>
+        <div class="pill"><span class="lbl">TIME</span><strong id="timeVal">60s</strong></div>
+      </div>
+      <div class="tb-g">
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="counter">
+      <button class="item-btn" data-item="0" type="button"><span class="key">1</span><span class="ico">☕</span><span class="nm">ESPRESSO</span></button>
+      <button class="item-btn" data-item="1" type="button"><span class="key">2</span><span class="ico">🍵</span><span class="nm">MATCHA</span></button>
+      <button class="item-btn" data-item="2" type="button"><span class="key">3</span><span class="ico">🧋</span><span class="nm">FRAPPE</span></button>
+      <button class="item-btn" data-item="3" type="button"><span class="key">4</span><span class="ico">🥐</span><span class="nm">PASTRY</span></button>
+      <button class="item-btn" data-item="4" type="button"><span class="key">5</span><span class="ico">🍰</span><span class="nm">CAKE</span></button>
+    </div>
+
+    <div id="startOverlay" class="overlay">
+      <div class="card">
+        <div class="eyebrow">BARISTA TIME MANAGEMENT</div>
+        <h1>CAFE RUSH</h1>
+        <p class="sub">Serve hungry cafe guests fast! Tap matching drinks and pastries (or press 1-5) before patience bars run dry to build tip streaks.</p>
+        <button id="playBtn" class="btn-pri" type="button">OPEN SHOP</button>
+      </div>
+    </div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">SHIFT COMPLETE</div>
+        <h2>CLOSING TIME!</h2>
+        <div class="stats">
+          <div class="sbox"><span class="lbl">TIPS</span><strong id="fScore">$0</strong></div>
+          <div class="sbox"><span class="lbl">SERVED</span><strong id="fServed">0</strong></div>
+          <div class="sbox"><span class="lbl">BEST</span><strong id="fBest">$0</strong></div>
+        </div>
+        <div class="btn-row">
+          <button id="overtimeBtn" class="btn-sec" type="button">+20s RUSH (AD)</button>
+          <button id="retryBtn" class="btn-pri" type="button">NEW SHIFT</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

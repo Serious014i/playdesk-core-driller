@@ -1,0 +1,32 @@
+* { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #140e0c; color: #fef3c7; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+#app { width: 100%; height: 100%; display: flex; flex-direction: column; overflow: hidden; }
+#topbar { flex: 0 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: clamp(6px, 1.2vmin, 12px) clamp(8px, 1.6vmin, 18px); background: rgba(28, 18, 14, 0.96); border-bottom: 1px solid rgba(251, 191, 36, 0.28); flex-wrap: wrap; }
+.tb-g { display: flex; align-items: center; gap: clamp(5px, 0.9vmin, 9px); }
+.brand { font-size: clamp(13px, 1.9vmin, 17px); font-weight: 900; letter-spacing: 0.1em; background: linear-gradient(135deg, #fde047, #fb923c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.pill { background: rgba(48, 30, 22, 0.85); border: 1px solid rgba(251, 191, 36, 0.28); border-radius: 999px; padding: clamp(3px, 0.6vmin, 5px) clamp(9px, 1.3vmin, 13px); display: flex; align-items: baseline; gap: 5px; }
+.lbl { font-size: clamp(8px, 1.1vmin, 10px); color: #fcd34d; font-weight: 700; letter-spacing: 0.08em; }
+.pill strong { font-size: clamp(12px, 1.7vmin, 15px); font-weight: 900; color: #fff; }
+.btn-sm { cursor: pointer; background: rgba(48, 30, 22, 0.9); color: #fef3c7; border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 8px; padding: clamp(4px, 0.7vmin, 6px) clamp(8px, 1.2vmin, 12px); font-size: clamp(10px, 1.3vmin, 12px); font-weight: 800; }
+#stage { flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; }
+#gameCanvas { display: block; width: 100%; height: 100%; }
+#counter { flex: 0 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(6px, 1.1vmin, 12px); padding: clamp(8px, 1.4vmin, 14px); background: rgba(24, 15, 12, 0.96); border-top: 2px solid rgba(251, 146, 60, 0.35); }
+.item-btn { cursor: pointer; position: relative; background: linear-gradient(180deg, #332018, #241610); border: 1px solid rgba(251, 191, 36, 0.38); border-radius: 12px; padding: clamp(6px, 1.2vmin, 12px) 4px; color: #fef3c7; display: flex; flex-direction: column; align-items: center; gap: 3px; transition: transform 0.08s ease, border-color 0.12s ease; }
+.item-btn:hover { border-color: #fde047; transform: translateY(-2px); }
+.item-btn:active { transform: scale(0.96); }
+.key { position: absolute; top: 4px; left: 6px; font-size: 10px; font-weight: 800; color: #fb923c; }
+.ico { font-size: clamp(18px, 3.2vmin, 28px); }
+.nm { font-size: clamp(8px, 1.2vmin, 11px); font-weight: 800; letter-spacing: 0.05em; }
+.overlay { position: absolute; inset: 0; background: rgba(14, 9, 7, 0.85); display: flex; align-items: center; justify-content: center; z-index: 20; padding: 12px; }
+.hidden { display: none !important; }
+.card { width: min(420px, 92vw); background: rgba(28, 18, 14, 0.97); border: 1px solid rgba(251, 191, 36, 0.45); border-radius: 20px; padding: clamp(16px, 3vmin, 28px); text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,0.7); }
+.eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; color: #fb923c; margin-bottom: 6px; }
+.card h1, .card h2 { font-size: clamp(22px, 4.4vmin, 36px); font-weight: 900; background: linear-gradient(135deg, #fde047, #fb923c); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 10px; }
+.sub { font-size: clamp(12px, 1.8vmin, 14px); line-height: 1.45; color: #e7d5c0; margin-bottom: 16px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 18px; }
+.sbox { background: rgba(255,255,255,0.04); border: 1px solid rgba(251,191,36,0.24); border-radius: 10px; padding: 10px 6px; display: flex; flex-direction: column; gap: 4px; }
+.sbox strong { font-size: 18px; color: #fff; }
+.btn-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.btn-pri, .btn-sec { cursor: pointer; border-radius: 999px; padding: 11px 26px; font-size: 14px; font-weight: 900; letter-spacing: 0.08em; border: none; }
+.btn-pri { background: linear-gradient(135deg, #fbbf24, #f97316); color: #160c06; }
+.btn-sec { background: rgba(56, 189, 248, 0.16); color: #7ee8fa; border: 1px solid rgba(56, 189, 248, 0.45); }
