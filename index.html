@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Trampoline Sky</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">ALTITUDE</span><span id="scoreVal">0m</span></div>
+        <div class="pill"><span class="lbl">STARS</span><span id="starVal">0</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0m</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">TRAMPOLINE SKY</h1>
+        <p id="ovSub">Bounce higher and higher across neon sky-pads! Hit super springs, snag star rings, and avoid fragile amber tiles.</p>
+        <div class="controls-hint">A/D or Left/Right or Drag: Steer Mid-Air &bull; Wrap Around Screen Edges</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">LAUNCH UP</button>
+          <button id="adBtn" class="btn gold hidden" type="button">JETPACK SAVE (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
