@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Bumper Arena</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas"></canvas>
+    <div id="hud">
+      <div class="hud-g">
+        <div class="pill"><span class="lbl">WAVE</span><strong id="waveVal">1</strong></div>
+        <div class="pill"><span class="lbl">K.O.</span><strong id="koVal">0</strong></div>
+        <div class="pill"><span class="lbl">BEST</span><strong id="bestVal">0</strong></div>
+      </div>
+      <div class="hud-g">
+        <button id="muteBtn" class="btn-ic" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="startOverlay" class="overlay">
+      <div class="card">
+        <div class="eyebrow">HOVER-BUMPER KNOCKOUT</div>
+        <h1>BUMPER ARENA</h1>
+        <p class="sub">Slam rival hover-bumpers off the glowing plasma ring! Chain boost rams as the arena shrinks and survive wave after wave.</p>
+        <div class="hint">WASD / Arrows or Drag to Drive · Space for Boost Ram</div>
+        <button id="playBtn" class="btn-pri" type="button">ENTER RING</button>
+      </div>
+    </div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">RING OUT</div>
+        <h2>KNOCKED OFF!</h2>
+        <div class="stats">
+          <div class="sbox"><span class="lbl">WAVE</span><strong id="fWave">1</strong></div>
+          <div class="sbox"><span class="lbl">K.O.</span><strong id="fKo">0</strong></div>
+          <div class="sbox"><span class="lbl">BEST</span><strong id="fBest">0</strong></div>
+        </div>
+        <div class="btn-row">
+          <button id="reviveBtn" class="btn-sec" type="button">RE-ENTER (AD)</button>
+          <button id="retryBtn" class="btn-pri" type="button">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
