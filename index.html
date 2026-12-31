@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Sokoban Forge</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">SOKOBAN FORGE</div>
+        <div class="pill"><span class="lbl">LEVEL</span><strong id="lvlVal">1 / 10</strong></div>
+        <div class="pill"><span class="lbl">MOVES</span><strong id="movesVal">0</strong></div>
+        <div class="pill"><span class="lbl">SOLVED</span><strong id="solvedVal">0 / 10</strong></div>
+      </div>
+      <div class="tb-g">
+        <button id="prevBtn" class="btn-sm" type="button">&lt;</button>
+        <button id="nextBtn" class="btn-sm" type="button">&gt;</button>
+        <button id="undoBtn" class="btn-sm" type="button">UNDO</button>
+        <button id="resetBtn" class="btn-sm" type="button">RESET</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="foot">WASD / Arrows or Swipe to push crates onto amber pads · Z Undo · R Reset</div>
+
+    <div id="winOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">FORGE ALIGNED</div>
+        <h2 id="winTitle">LEVEL COMPLETE</h2>
+        <p id="winSub" class="sub">Solved in 0 moves</p>
+        <button id="continueBtn" class="btn-pri" type="button">NEXT LEVEL</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
