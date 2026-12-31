@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Connect Pulse</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">CONNECT PULSE</div>
+        <div class="pill"><span class="lbl">YOU</span><strong id="w1Val">0</strong></div>
+        <div class="pill"><span class="lbl">RIVAL</span><strong id="w2Val">0</strong></div>
+        <div id="turnPill" class="pill turn">YOUR TURN</div>
+      </div>
+      <div class="tb-g">
+        <button id="modeBtn" class="btn-sm" type="button">VS AI (HARD)</button>
+        <button id="newBtn" class="btn-sm" type="button">NEW MATCH</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="foot">Click a column (or press 1-7) to drop a glowing disc · Connect 4 in any direction to win</div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">FOUR IN A ROW</div>
+        <h2 id="winTitle">CYAN WINS!</h2>
+        <button id="againBtn" class="btn-pri" type="button">PLAY AGAIN</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
