@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Slide Rush</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">MOVES</span><span id="movesVal">0</span></div>
+        <div class="pill"><span class="lbl">TIME</span><span id="timeVal">0.0s</span></div>
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">--</span></div>
+      </div>
+      <div class="hud-right">
+        <button id="sz3Btn" class="icon-btn active" type="button">3x3</button>
+        <button id="sz4Btn" class="icon-btn" type="button">4x4</button>
+        <button id="sz5Btn" class="icon-btn" type="button">5x5</button>
+        <button id="hintBtn" class="icon-btn gold" type="button">HINT (AD)</button>
+        <button id="resetBtn" class="icon-btn" type="button">SHUFFLE</button>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay hidden">
+      <div class="card">
+        <h1 id="ovTitle">PUZZLE SOLVED!</h1>
+        <p id="ovSub">Crisp tile mastery!</p>
+        <button id="playBtn" class="btn primary" type="button">NEXT SHUFFLE</button>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
