@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Sudoku Glow</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">SUDOKU GLOW</div>
+        <div class="pill"><span class="lbl">TIME</span><strong id="timeVal">0:00</strong></div>
+        <div class="pill"><span class="lbl">LIVES</span><strong id="livesVal">♥♥♥</strong></div>
+      </div>
+      <div class="tb-g">
+        <button id="diffBtn" class="btn-sm" type="button">MEDIUM</button>
+        <button id="hintBtn" class="btn-sm gold" type="button">HINT</button>
+        <button id="newBtn" class="btn-sm" type="button">NEW</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="numpad"></div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div id="resEye" class="eyebrow">PUZZLE SOLVED</div>
+        <h2 id="resTitle">SUDOKU COMPLETE!</h2>
+        <p id="resSub" class="sub">Finished in 2:14</p>
+        <button id="againBtn" class="btn-pri" type="button">NEW PUZZLE</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
