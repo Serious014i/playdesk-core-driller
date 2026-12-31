@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Nonogram Vault</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">NONOGRAM VAULT</div>
+        <div class="pill"><span class="lbl">PUZZLE</span><strong id="puzVal">1 / 12</strong></div>
+        <div class="pill"><span class="lbl">LIVES</span><strong id="livesVal">♥♥♥</strong></div>
+        <div class="pill"><span class="lbl">SOLVED</span><strong id="solvedVal">0 / 12</strong></div>
+      </div>
+      <div class="tb-g">
+        <button id="modeBtn" class="btn-sm active" type="button">MODE: FILL</button>
+        <button id="prevBtn" class="btn-sm" type="button">&lt;</button>
+        <button id="nextBtn" class="btn-sm" type="button">&gt;</button>
+        <button id="hintBtn" class="btn-sm gold" type="button">HINT</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="foot">Left-Click / Tap to Fill · Right-Click or Toggle Mode for X · Reveal the hidden pixel art</div>
+
+    <div id="winOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">ARTWORK REVEALED</div>
+        <h2 id="winTitle">CROWN</h2>
+        <p id="winSub" class="sub">Solved cleanly!</p>
+        <button id="continueBtn" class="btn-pri" type="button">NEXT PUZZLE</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
