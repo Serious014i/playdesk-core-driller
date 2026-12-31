@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Flak Commander</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">SCORE</span><span id="scoreVal">0</span></div>
+        <div class="pill"><span class="lbl">WAVE</span><span id="waveVal">1</span></div>
+        <div class="pill"><span class="lbl">DOMES</span><span id="domeVal">3</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">FLAK COMMANDER</h1>
+        <p id="ovSub">Defend your coastal neon domes from falling meteor pods and bomber drones! Lead your shots so flak bursts intercept multiple threats at once.</p>
+        <div class="controls-hint">Click / Tap anywhere in the sky to launch an intercept flak shell</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">DEFEND BASE</button>
+          <button id="adBtn" class="btn gold hidden" type="button">REBUILD DOMES (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
