@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Naval Radar</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">NAVAL RADAR</div>
+        <div class="pill"><span class="lbl">ENEMY SHIPS</span><strong id="enVal">5</strong></div>
+        <div class="pill"><span class="lbl">YOUR SHIPS</span><strong id="myVal">5</strong></div>
+        <div id="statusPill" class="pill status">FIRE AT ENEMY RADAR</div>
+      </div>
+      <div class="tb-g">
+        <button id="newBtn" class="btn-sm" type="button">NEW BATTLE</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="foot">Click any cell on the right Enemy Radar to launch a salvo · Sink all 5 enemy vessels to win</div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">ENGAGEMENT COMPLETE</div>
+        <h2 id="winTitle">FLEET VICTORY!</h2>
+        <p id="winSub" class="sub">All enemy vessels destroyed.</p>
+        <button id="againBtn" class="btn-pri" type="button">NEW CAMPAIGN</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
