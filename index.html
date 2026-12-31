@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Rhythm Pulse</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="hud">
+      <div class="hud-g">
+        <div class="pill"><span class="lbl">SCORE</span><strong id="scoreVal">0</strong></div>
+        <div class="pill combo"><span class="lbl">COMBO</span><strong id="comboVal">0</strong></div>
+        <div class="pill"><span class="lbl">BEST</span><strong id="bestVal">0</strong></div>
+      </div>
+      <div class="hud-g">
+        <div class="pill hp"><span class="lbl">ENERGY</span><strong id="hpVal">100%</strong></div>
+        <button id="muteBtn" class="btn-ic" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="judge" class="judge hidden">PERFECT!</div>
+
+    <div id="startOverlay" class="overlay">
+      <div class="card">
+        <div class="eyebrow">4-LANE SYNTHWAVE RHYTHM</div>
+        <h1>RHYTHM PULSE</h1>
+        <p class="sub">Tap falling neon beats right on the glow bar to play live synth melodies, stack multipliers and ride the pulse as tempo climbs.</p>
+        <div class="hint">Keys D · F · J · K or Tap / Click the 4 Lanes</div>
+        <button id="playBtn" class="btn-pri" type="button">DROP BEAT</button>
+      </div>
+    </div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">TRACK ENDED</div>
+        <h2>RHYTHM LOST</h2>
+        <div class="stats">
+          <div class="sbox"><span class="lbl">SCORE</span><strong id="fScore">0</strong></div>
+          <div class="sbox"><span class="lbl">MAX COMBO</span><strong id="fCombo">0</strong></div>
+          <div class="sbox"><span class="lbl">BEST</span><strong id="fBest">0</strong></div>
+        </div>
+        <div class="btn-row">
+          <button id="encoreBtn" class="btn-sec" type="button">ENCORE (AD)</button>
+          <button id="retryBtn" class="btn-pri" type="button">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
