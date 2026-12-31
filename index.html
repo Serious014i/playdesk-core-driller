@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Orbit Launcher</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="hud">
+      <div class="hud-g">
+        <div class="pill"><span class="lbl">MISSION</span><strong id="lvlVal">1 / 8</strong></div>
+        <div class="pill"><span class="lbl">ORBIT</span><strong id="holdVal">0.0 / 4.0s</strong></div>
+        <div class="pill"><span class="lbl">LAUNCHES</span><strong id="tryVal">0</strong></div>
+      </div>
+      <div class="hud-g">
+        <button id="clearBtn" class="btn-ic" type="button">CLEAR</button>
+        <button id="muteBtn" class="btn-ic" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="foot">Drag from the glowing launch pad to sling a satellite into the emerald target orbit ring</div>
+
+    <div id="winOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">ORBIT STABILIZED</div>
+        <h2 id="winTitle">MISSION COMPLETE!</h2>
+        <p id="winSub" class="sub">Satellite locked into stable orbit.</p>
+        <button id="nextBtn" class="btn-pri" type="button">NEXT MISSION</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
