@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Balloon Sniper</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">SCORE</span><span id="scoreVal">0</span></div>
+        <div class="pill"><span class="lbl">TIME</span><span id="timeVal">45s</span></div>
+        <div class="pill"><span class="lbl">STREAK</span><span id="streakVal">x1</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">BALLOON SNIPER</h1>
+        <p id="ovSub">Pop rising neon balloons in a twilight carnival gallery! Chain hits for streak multipliers, snipe golden bonus balloons, and never pop dark hazard bombs.</p>
+        <div class="controls-hint">Click / Tap directly on balloons to snipe &bull; Chain hits for up to x8!</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">START ROUND</button>
+          <button id="adBtn" class="btn gold hidden" type="button">+20s OVERTIME (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
