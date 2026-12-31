@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Laser Dodger</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">SCORE</span><span id="scoreVal">0</span></div>
+        <div class="pill"><span class="lbl">TIME</span><span id="timeVal">0.0s</span></div>
+        <div class="pill"><span class="lbl">SHIELD</span><span id="shieldVal">1</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">LASER DODGER</h1>
+        <p id="ovSub">Read the warning beams, dash into safe pockets before neon lasers ignite, and grab cyan energy prisms for huge score combos!</p>
+        <div class="controls-hint">WASD / Arrows / Drag: Move &bull; Space: Quick Dash</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">ENTER ARENA</button>
+          <button id="adBtn" class="btn gold hidden" type="button">EXTRA SHIELD (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
