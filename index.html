@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Archery Wind</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="hud">
+      <div class="hud-g">
+        <div class="pill"><span class="lbl">SCORE</span><strong id="scoreVal">0</strong></div>
+        <div class="pill"><span class="lbl">ARROWS</span><strong id="arrowVal">10</strong></div>
+        <div class="pill"><span class="lbl">BEST</span><strong id="bestVal">0</strong></div>
+      </div>
+      <div class="hud-g">
+        <div id="windPill" class="pill wind">WIND 0.0 &rarr;</div>
+        <button id="muteBtn" class="btn-ic" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="banner" class="banner hidden">BULLSEYE! +10</div>
+
+    <div id="startOverlay" class="overlay">
+      <div class="card">
+        <div class="eyebrow">PRECISION TARGET TOURNAMENT</div>
+        <h1>ARCHERY WIND</h1>
+        <p class="sub">Read the live crosswind, hold &amp; aim your swaying bow sight to compensate, and release to pin ten arrows into the gold bullseye.</p>
+        <div class="hint">Hold Click / Touch &amp; Aim, Release to Loose Arrow</div>
+        <button id="playBtn" class="btn-pri" type="button">DRAW BOW</button>
+      </div>
+    </div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">TOURNAMENT COMPLETE</div>
+        <h2>FINAL TALLY</h2>
+        <div class="stats">
+          <div class="sbox"><span class="lbl">SCORE</span><strong id="fScore">0 / 100</strong></div>
+          <div class="sbox"><span class="lbl">BEST</span><strong id="fBest">0</strong></div>
+        </div>
+        <button id="retryBtn" class="btn-pri" type="button">SHOOT AGAIN</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
