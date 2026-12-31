@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Mancala Glow</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">TURN</span><span id="turnVal">YOUR MOVE</span></div>
+        <div class="pill"><span class="lbl">YOU</span><span id="pVal">0</span></div>
+        <div class="pill"><span class="lbl">BOT</span><span id="aiVal">0</span></div>
+      </div>
+      <div class="hud-right">
+        <button id="hintBtn" class="icon-btn gold" type="button">BEST PIT (AD)</button>
+        <button id="newBtn" class="icon-btn" type="button">NEW GAME</button>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">MANCALA GLOW</h1>
+        <p id="ovSub">Sow glowing gems counter-clockwise from your bottom pits! Land in your right store for an extra turn, or land in an empty own pit to capture opposite gems.</p>
+        <div class="controls-hint">Click / Tap any of your 6 bottom pits to sow its gems</div>
+        <button id="playBtn" class="btn primary" type="button">PLAY MATCH</button>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
