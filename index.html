@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Orb Pop Chain</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas"></canvas>
+    <div id="hud">
+      <div class="hud-g">
+        <div class="pill"><span class="lbl">STAGE</span><strong id="stageVal">1 / 12</strong></div>
+        <div class="pill"><span class="lbl">GOAL</span><strong id="goalVal">0 / 4</strong></div>
+        <div class="pill"><span class="lbl">SCORE</span><strong id="scoreVal">0</strong></div>
+      </div>
+      <div class="hud-g">
+        <button id="muteBtn" class="btn-ic" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="startOverlay" class="overlay">
+      <div class="card">
+        <div class="eyebrow">CHAIN REACTION ARCADE</div>
+        <h1>ORB POP CHAIN</h1>
+        <p class="sub">You get ONE plasma spark per stage. Click or tap at the perfect moment to detonate a chain reaction of drifting neon orbs.</p>
+        <div class="hint">Click / Tap Anywhere to Trigger Your Chain Blast</div>
+        <button id="playBtn" class="btn-pri" type="button">START CHAIN</button>
+      </div>
+    </div>
+
+    <div id="resOverlay" class="overlay hidden">
+      <div class="card">
+        <div id="resEye" class="eyebrow">STAGE CLEARED</div>
+        <h2 id="resTitle">CHAIN COMPLETE!</h2>
+        <p id="resSub" class="sub">Popped 12 / 10 orbs</p>
+        <button id="nextBtn" class="btn-pri" type="button">NEXT STAGE</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
