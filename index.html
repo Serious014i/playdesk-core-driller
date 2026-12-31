@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Nim Stones</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">TURN</span><span id="turnVal">YOUR MOVE</span></div>
+        <div class="pill"><span class="lbl">STREAK</span><span id="streakVal">0</span></div>
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+      </div>
+      <div class="hud-right">
+        <button id="hintBtn" class="icon-btn gold" type="button">SMART HINT (AD)</button>
+        <button id="newBtn" class="icon-btn" type="button">NEW BOARD</button>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="actionBar">
+      <button id="takeBtn" class="btn primary" type="button" disabled>TAKE SELECTED</button>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">NIM STONES</h1>
+        <p id="ovSub">Outsmart the Crystal Oracle! On your turn, select 1 or more crystals from a single row and claim them. Whoever takes the very last crystal wins!</p>
+        <div class="controls-hint">Tap crystals in one row to select &bull; Press TAKE SELECTED to end turn</div>
+        <button id="playBtn" class="btn primary" type="button">START DUEL</button>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
