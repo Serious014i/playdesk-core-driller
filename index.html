@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Turret Defense</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas"></canvas>
+    <div id="hud">
+      <div class="hud-g">
+        <div class="pill"><span class="lbl">WAVE</span><strong id="waveVal">1</strong></div>
+        <div class="pill"><span class="lbl">SCORE</span><strong id="scoreVal">0</strong></div>
+        <div class="pill"><span class="lbl">CREDITS</span><strong id="credVal">0</strong></div>
+      </div>
+      <div class="hud-g">
+        <div class="pill hp"><span class="lbl">CORE</span><strong id="hpVal">100%</strong></div>
+        <button id="upgBtn" class="btn-ic gold" type="button">UPGRADE (100)</button>
+        <button id="muteBtn" class="btn-ic" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="startOverlay" class="overlay">
+      <div class="card">
+        <div class="eyebrow">360° PLASMA CITADEL</div>
+        <h1>TURRET DEFENSE</h1>
+        <p class="sub">Aim and fire your central plasma turret to intercept waves of drones and armored cruisers from every angle. Upgrade firepower with credits.</p>
+        <div class="hint">Aim with Mouse / Touch (Auto-Fire while Holding) · E to Upgrade</div>
+        <button id="playBtn" class="btn-pri" type="button">ACTIVATE TURRET</button>
+      </div>
+    </div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">CITADEL BREACHED</div>
+        <h2>CORE DESTROYED</h2>
+        <div class="stats">
+          <div class="sbox"><span class="lbl">WAVE</span><strong id="fWave">1</strong></div>
+          <div class="sbox"><span class="lbl">SCORE</span><strong id="fScore">0</strong></div>
+          <div class="sbox"><span class="lbl">BEST</span><strong id="fBest">0</strong></div>
+        </div>
+        <div class="btn-row">
+          <button id="repairBtn" class="btn-sec" type="button">RESTORE CORE (AD)</button>
+          <button id="retryBtn" class="btn-pri" type="button">REBUILD</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
