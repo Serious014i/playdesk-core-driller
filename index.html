@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Relic Diver</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas"></canvas>
+    <div id="hud">
+      <div class="hud-g">
+        <div class="pill"><span class="lbl">BANKED</span><strong id="scoreVal">$0</strong></div>
+        <div class="pill"><span class="lbl">BAG</span><strong id="bagVal">$0</strong></div>
+        <div class="pill"><span class="lbl">BEST</span><strong id="bestVal">$0</strong></div>
+      </div>
+      <div class="hud-g">
+        <div class="air-wrap">
+          <span class="lbl">O2</span>
+          <div class="air-bar"><div id="airFill"></div></div>
+        </div>
+        <button id="muteBtn" class="btn-ic" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="startOverlay" class="overlay">
+      <div class="card">
+        <div class="eyebrow">DEEP-SEA TREASURE EXPEDITION</div>
+        <h1>RELIC DIVER</h1>
+        <p class="sub">Dive into luminous coral trenches to collect sunken gold relics and return to the surface boat to bank your haul before your oxygen runs out.</p>
+        <div class="hint">WASD / Arrows or Drag Anywhere to Swim · Surface to Refill O2 &amp; Bank Gold</div>
+        <button id="playBtn" class="btn-pri" type="button">DIVE IN</button>
+      </div>
+    </div>
+
+    <div id="overOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">OUT OF OXYGEN</div>
+        <h2>EXPEDITION OVER</h2>
+        <div class="stats">
+          <div class="sbox"><span class="lbl">BANKED</span><strong id="fScore">$0</strong></div>
+          <div class="sbox"><span class="lbl">BEST</span><strong id="fBest">$0</strong></div>
+        </div>
+        <div class="btn-row">
+          <button id="refillBtn" class="btn-sec" type="button">O2 TANK (AD)</button>
+          <button id="retryBtn" class="btn-pri" type="button">DIVE AGAIN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
