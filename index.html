@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Meteor Catch</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">SCORE</span><span id="scoreVal">0</span></div>
+        <div class="pill"><span class="lbl">PLANET HP</span><span id="hpVal">5</span></div>
+        <div class="pill"><span class="lbl">COMBO</span><span id="comboVal">x1</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">METEOR CATCH</h1>
+        <p id="ovSub">Rotate your orbital energy shield around the neon planet! Shatter fiery incoming meteors to build combo multipliers and absorb golden star cores.</p>
+        <div class="controls-hint">Move Mouse / Touch around planet OR A/D / Left/Right Arrows to Rotate Shield</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">ACTIVATE SHIELD</button>
+          <button id="adBtn" class="btn gold hidden" type="button">RESTORE PLANET (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
