@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Solar Colony</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">ENERGY</span><span id="enVal">0</span></div>
+        <div class="pill"><span class="lbl">OUTPUT</span><span id="epsVal">0/s</span></div>
+        <div class="pill"><span class="lbl">COLONISTS</span><span id="popVal">10</span></div>
+      </div>
+      <div class="hud-right">
+        <button id="adBtn" class="icon-btn gold" type="button">SOLAR FLARE 2X (AD)</button>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="shopBar"></div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
