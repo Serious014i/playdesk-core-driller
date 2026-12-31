@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Aquarium Glow</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">PEARLS</span><span id="pearlVal">60</span></div>
+        <div class="pill"><span class="lbl">FISH</span><span id="fishVal">3</span></div>
+        <div class="pill"><span class="lbl">DAY</span><span id="dayVal">1</span></div>
+      </div>
+      <div class="hud-right">
+        <button id="buyFishBtn" class="shop-btn" type="button">+ FISH (40)</button>
+        <button id="buyAutoBtn" class="shop-btn" type="button">+ AUTO-FEED (90)</button>
+        <button id="adBtn" class="shop-btn gold" type="button">+120 PEARLS (AD)</button>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1>AQUARIUM GLOW</h1>
+        <p>Nurture a bioluminescent neon reef! Tap the water to drop food pellets, tap glowing pearls to harvest them, and zap shadow crabs before they spook your fish.</p>
+        <div class="controls-hint">Click / Tap Water: Drop Food &bull; Click Pearls: Harvest &bull; Click Shadow Crabs: Zap</div>
+        <button id="playBtn" class="btn primary" type="button">OPEN REEF</button>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
