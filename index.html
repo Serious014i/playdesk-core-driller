@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Cyber Kart</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">LAP</span><span id="lapVal">1/3</span></div>
+        <div class="pill"><span class="lbl">TIME</span><span id="timeVal">0.0s</span></div>
+        <div class="pill"><span class="lbl">SPEED</span><span id="spdVal">0</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">--</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">CYBER KART</h1>
+        <p id="ovSub">Tear around the neon oval circuit! Hit cyan turbo chevrons, drift smoothly through apexes, and beat 3-lap track records.</p>
+        <div class="controls-hint">W/Up: Throttle &bull; A/D or Left/Right: Steer &bull; Space: Turbo Drift</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">START RACE</button>
+          <button id="adBtn" class="btn gold hidden" type="button">TURBO START (AD)</button>
+        </div>
+      </div>
+    </div>
+    <div id="touchControls">
+      <button id="btnLeft" class="touch-btn" type="button">LEFT</button>
+      <button id="btnRight" class="touch-btn" type="button">RIGHT</button>
+      <button id="btnGas" class="touch-btn gas" type="button">GAS</button>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
