@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Flood Matrix</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">FLOOD MATRIX</div>
+        <div class="pill"><span class="lbl">MOVES</span><strong id="movesVal">0 / 22</strong></div>
+        <div class="pill"><span class="lbl">STREAK</span><strong id="streakVal">0</strong></div>
+      </div>
+      <div class="tb-g">
+        <button id="newBtn" class="btn-sm" type="button">NEW BOARD</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div id="palette"></div>
+
+    <div id="resOverlay" class="overlay hidden">
+      <div class="card">
+        <div id="resEye" class="eyebrow">MATRIX UNIFIED</div>
+        <h2 id="resTitle">BOARD FLOODED!</h2>
+        <p id="resSub" class="sub">Unified in 18 / 22 moves</p>
+        <button id="againBtn" class="btn-pri" type="button">NEXT BOARD</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
