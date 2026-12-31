@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Potion Atelier</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">POTION ATELIER</div>
+        <div class="pill"><span class="lbl">ESSENCE</span><strong id="essVal">0</strong></div>
+        <div class="pill"><span class="lbl">PER SEC</span><strong id="epsVal">0/s</strong></div>
+        <div class="pill"><span class="lbl">FLASKS</span><strong id="flaskVal">0</strong></div>
+      </div>
+      <div class="tb-g">
+        <button id="boostBtn" class="btn-sm gold" type="button">2x BREW (AD)</button>
+        <button id="transBtn" class="btn-sm purp" type="button">TRANSMUTE</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="main">
+      <div id="cauldronWrap">
+        <canvas id="gameCanvas"></canvas>
+        <div class="tap-hint">Tap the Bubbling Cauldron or Press Space · Catch Mana Wisps</div>
+      </div>
+      <div id="shop">
+        <div class="shop-head">
+          <span>ALCHEMY STATIONS</span>
+          <span id="multInfo" class="mult-info">Bonus: +0%</span>
+        </div>
+        <div id="upgList" class="upg-list"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
