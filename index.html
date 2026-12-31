@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Core Driller</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">CORE DRILLER</div>
+        <div class="pill"><span class="lbl">ORE</span><strong id="oreVal">0</strong></div>
+        <div class="pill"><span class="lbl">ORE/S</span><strong id="opsVal">0</strong></div>
+        <div class="pill"><span class="lbl">DEPTH</span><strong id="depthVal">0m</strong></div>
+        <div id="stratumPill" class="pill stratum">CRUST</div>
+      </div>
+      <div class="tb-g">
+        <button id="boostBtn" class="btn-sm gold" type="button">2x BOOST (AD)</button>
+        <button id="prestigeBtn" class="btn-sm purp" type="button">PRESTIGE</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="main">
+      <div id="shaftWrap">
+        <canvas id="gameCanvas"></canvas>
+        <div class="tap-hint">Click / Tap Borehole or Press Space to Overdrive Drill</div>
+      </div>
+      <div id="shop">
+        <div class="shop-head">
+          <span>UPGRADES</span>
+          <span id="shardInfo" class="shard-info">Shards: 0 (+0%)</span>
+        </div>
+        <div id="upgradeList" class="upg-list"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
