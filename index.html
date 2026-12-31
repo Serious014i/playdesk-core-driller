@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Table Rally</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">YOU</span><span id="pScore">0</span></div>
+        <div class="pill"><span class="lbl">BOT</span><span id="aiScore">0</span></div>
+        <div class="pill"><span class="lbl">RALLY</span><span id="rallyVal">0</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">WINS</span><span id="winsVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">TABLE RALLY</h1>
+        <p id="ovSub">Fast-paced neon table tennis! Slice your paddle sideways on impact to put curve spin on the ball. First to 11 points wins the set!</p>
+        <div class="controls-hint">Move Mouse / Touch Drag or A/D / Left/Right Arrows to Control Paddle</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">SERVE MATCH</button>
+          <button id="adBtn" class="btn gold hidden" type="button">REMATCH BOOST (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
