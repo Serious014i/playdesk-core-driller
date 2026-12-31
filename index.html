@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Mirror Maze</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">LEVEL</span><span id="lvlVal">1</span></div>
+        <div class="pill"><span class="lbl">ROTATIONS</span><span id="rotVal">0</span></div>
+      </div>
+      <div class="hud-right">
+        <button id="hintBtn" class="icon-btn gold" type="button">ALIGN 1 (AD)</button>
+        <button id="resetBtn" class="icon-btn" type="button">RESET</button>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay hidden">
+      <div class="card">
+        <h1 id="ovTitle">CORE ENERGIZED!</h1>
+        <p id="ovSub">Laser beam locked onto the crystal receiver.</p>
+        <button id="nextBtn" class="btn primary" type="button">NEXT LEVEL</button>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
